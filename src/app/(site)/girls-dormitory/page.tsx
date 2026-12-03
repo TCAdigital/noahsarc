@@ -5,6 +5,21 @@ import Reveal from "@/components/Reveal";
 import SmartLink from "@/components/SmartLink";
 import { DORMITORY_DONATE_URL } from "@/lib/links";
 
+const PROGRESS_PHOTOS = [
+  {
+    src: "/images/girls-dormitory-progress-01.jpg",
+    alt: "The girls’ dormitory walls rising behind the site fence",
+  },
+  {
+    src: "/images/girls-dormitory-progress-02.jpg",
+    alt: "Scaffolding around the two-storey dormitory building",
+  },
+  {
+    src: "/images/girls-dormitory-progress-03.jpg",
+    alt: "Windows fitted on the dormitory’s upper floor",
+  },
+];
+
 export default function GirlsDormitory() {
   return (
     <main className="bg-white text-stone-900 leading-relaxed min-h-screen">
@@ -144,6 +159,36 @@ export default function GirlsDormitory() {
                 </p>
               </div>
             </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* Construction progress */}
+      <section className="pb-32 bg-white">
+        <div className="container mx-auto px-6">
+          <Reveal className="max-w-2xl mb-12">
+            <span className="text-emerald-700 font-bold uppercase text-[10px] tracking-widest block mb-3">
+              On the Ground
+            </span>
+            <h2 className="text-3xl md:text-4xl font-bold text-stone-900 tracking-tight">
+              Construction Progress
+            </h2>
+          </Reveal>
+          <div className="grid gap-6 md:grid-cols-3">
+            {PROGRESS_PHOTOS.map((photo) => (
+              <Reveal
+                key={photo.src}
+                className="relative aspect-[4/3] rounded-[2rem] overflow-hidden shadow-xl"
+              >
+                <Image
+                  src={photo.src}
+                  alt={photo.alt}
+                  fill
+                  sizes="(min-width: 768px) 33vw, 100vw"
+                  className="object-cover"
+                />
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

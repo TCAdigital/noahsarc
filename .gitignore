@@ -40,3 +40,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Raw photos from the Noah's Arc team; the optimised copies live in public/images
+/fotos/
