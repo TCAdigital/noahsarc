@@ -1,6 +1,7 @@
 import { ExternalLink, Handshake, Heart, MapPin, MessageCircle } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 
 import ContactForm from "@/components/ContactForm";
 import { getSiteContent } from "@/lib/content";
@@ -165,7 +166,15 @@ export default async function Contact() {
             <p className="text-emerald-50 leading-relaxed mb-4">
               Supporters in the United States who would like a tax-deductible
               receipt can give through ThinSpace Africa, our U.S. strategic
-              partner, which supports the work of Noah’s Arc.
+              partner, which supports the work of Noah’s Arc. You can do this
+              securely on our{" "}
+              <Link
+                href="/donate"
+                className="font-bold text-amber-400 underline underline-offset-4 hover:text-amber-300"
+              >
+                donation page
+              </Link>
+              .
             </p>
             <p className="text-emerald-50 leading-relaxed">
               Supporters may also give directly to Noah’s Arc Organization.

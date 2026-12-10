@@ -214,9 +214,22 @@ export default async function Home() {
               <div
                 key={partner.name}
                 className={`p-6 rounded-xl flex items-center justify-center h-24 shadow-md transition-transform hover:scale-105 ${
-                  PARTNER_THEMES[partner.theme] ?? PARTNER_THEMES.dark
+                  partner.logo
+                    ? "bg-white"
+                    : PARTNER_THEMES[partner.theme] ?? PARTNER_THEMES.dark
                 }`}
               >
+                {partner.logo ? (
+                  <div className="relative w-full h-full">
+                    <SiteImage
+                      src={partner.logo}
+                      alt={[partner.name, partner.subName].filter(Boolean).join(" ")}
+                      fill
+                      sizes="(min-width: 768px) 20vw, 40vw"
+                      className="object-contain"
+                    />
+                  </div>
+                ) : (
                 <div className="text-center leading-none">
                   <span className="font-bold text-xl block uppercase tracking-tight">
                     {partner.name}
@@ -227,6 +240,7 @@ export default async function Home() {
                     </span>
                   )}
                 </div>
+                )}
               </div>
             ))}
           </div>

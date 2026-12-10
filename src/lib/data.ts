@@ -73,6 +73,8 @@ export type SiteContent = {
       name: string;
       subName?: string;
       theme: PartnerTheme;
+      /** Logo image. Empty shows the name on a coloured card instead. */
+      logo: string;
     }[];
   };
   projects: {
@@ -238,10 +240,10 @@ export const defaultSiteContent: SiteContent = {
       "Working together with global organizations to create lasting impact.",
     cta: { text: "Become a partner", href: "/contact" },
     list: [
-      { name: "Emmaus Church", subName: "", theme: "dark" },
-      { name: "ThinSpace Africa", subName: "", theme: "amber" },
-      { name: "Agoura", subName: "Bible Fellowship", theme: "blue" },
-      { name: "Rockwell", subName: "Foundation", theme: "green" },
+      { name: "Emmaus Church", subName: "", theme: "dark", logo: "" },
+      { name: "ThinSpace Africa", subName: "", theme: "amber", logo: "" },
+      { name: "Agoura", subName: "Bible Fellowship", theme: "blue", logo: "" },
+      { name: "Rockwell", subName: "Foundation", theme: "green", logo: "" },
     ],
   },
   projects: {

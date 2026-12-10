@@ -60,6 +60,18 @@ the dashboard re-verifies the session before rendering, and the Server Action
 re-verifies it again before writing (Server Actions are reachable by direct
 POST). Supabase RLS is the final gate.
 
+## Donations
+
+Gifts are made on Stripe-hosted pages that ThinSpace Africa (TSA), Noah's Arc's
+U.S. partner, creates in its own Stripe account; TSA keeps all Stripe keys and
+issues the tax-deductible receipts. The site holds no keys and needs no webhook.
+
+Every giving button leads to `/donate`, which links to those pages: one
+one-time link (any amount, donor picks the fund), a child sponsorship link and
+fixed monthly amounts. The URLs live in
+[`src/lib/donations.ts`](src/lib/donations.ts); a button whose URL is still
+empty points to `/contact`. After paying, Stripe sends donors to `/thank-you`.
+
 ## Contact form
 
 Messages sent through `/contact` are stored in the `contact_messages` table and
