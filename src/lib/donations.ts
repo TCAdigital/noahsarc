@@ -59,8 +59,8 @@ export const MONTHLY_GIFTS: GivingLink[] = [
     url: "https://donate.stripe.com/bJefZg8qyebTd6QdNm1Nu04",
   },
   {
-    id: "monthly-75",
-    label: "$75 / month",
+    id: "monthly-100",
+    label: "$100 / month",
     description: "",
     url: "https://donate.stripe.com/28E8wOeOW5Fn0k4bFe1Nu05",
   },
@@ -76,4 +76,5 @@ export function givingHref(link: GivingLink): string {
  * login link from TSA (https://billing.stripe.com/p/login/...) once it is
  * turned on. Empty means donors are asked to contact us instead.
  */
-export const MANAGE_MONTHLY_URL = "";
+export const MANAGE_MONTHLY_URL =
+  "https://billing.stripe.com/p/login/bJefZgayG1p72scfVu1Nu00";
